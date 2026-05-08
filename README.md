@@ -2,6 +2,9 @@
 
 A modern and responsive website built for the OSCode Club Technical Team Recruitment Task.
 
+## 🌐 Live Demo
+https://dharyagoyal.github.io/oscode-club-website/
+
 ## 🚀 Problem Statement
 
 Student clubs often lack a modern and engaging online presence to showcase events, teams, and community activities.  

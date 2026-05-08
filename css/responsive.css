@@ -1,0 +1,28 @@
+@media (max-width: 1100px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 60px;
+    padding-top: 60px;
+  }
+
+  .hero-left {
+    width: 100%;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .features-section,
+  .event-preview-grid,
+  .events-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
